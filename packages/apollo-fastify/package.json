@@ -9,9 +9,9 @@
     "@inversifyjs/apollo-core": "workspace:*"
   },
   "devDependencies": {
-    "@inversifyjs/http-fastify": "5.10.1",
+    "@inversifyjs/http-fastify": "5.10.2",
     "@graphql-tools/utils": "13.2.3",
-    "@types/node": "26.6.11",
+    "@types/node": "26.6.12",
     "@vitest/coverage-v8": "5.1.2",
     "eslint": "10.16.0",
     "fastify": "5.12.8",
@@ -41,8 +41,8 @@
   "name": "@inversifyjs/apollo-fastify",
   "peerDependencies": {
     "@apollo/server": "^5.5.4",
-    "@inversifyjs/http-core": "^5.10.1",
-    "inversify": "^8.3.0"
+    "@inversifyjs/http-core": "^5.10.2",
+    "inversify": "^8.3.1"
   },
   "publishConfig": {
     "access": "public"
