@@ -9,7 +9,7 @@
     "graphql-ws": "6.5.0"
   },
   "devDependencies": {
-    "@as-integrations/express5": "1.1.2",
+    "@as-integrations/express5": "2.0.0",
     "@as-integrations/fastify": "3.1.0",
     "@graphql-tools/utils": "13.2.3",
     "@inversifyjs/apollo-express": "workspace:*",

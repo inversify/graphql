@@ -5,7 +5,7 @@
   },
   "description": "InversifyJs GraphQL Apollo express package",
   "dependencies": {
-    "@as-integrations/express5": "^1.1.2",
+    "@as-integrations/express5": "^2.0.0",
     "@inversifyjs/apollo-core": "workspace:*"
   },
   "devDependencies": {
