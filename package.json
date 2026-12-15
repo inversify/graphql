@@ -6,7 +6,7 @@
   "name": "root",
   "description": "Inversify GraphQL monorepo root package",
   "devDependencies": {
-    "@changesets/cli": "3.1.0",
+    "@changesets/cli": "3.2.0",
     "@commitlint/cli": "21.3.0",
     "@commitlint/config-conventional": "21.3.0",
     "@commitlint/prompt-cli": "21.3.0",
