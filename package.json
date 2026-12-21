@@ -19,13 +19,13 @@
     "@inversifyjs/foundation-typescript-config": "0.2.2",
     "@inversifyjs/foundation-vitest-config": "0.2.5",
     "husky": "9.1.7",
-    "knip": "6.55.0",
+    "knip": "6.56.2",
     "lint-staged": "17.7.0",
     "turbo": "2.11.17"
   },
   "homepage": "https://inversify.io/graphql/",
   "license": "MIT",
-  "packageManager": "pnpm@12.29.0",
+  "packageManager": "pnpm@12.30.1",
   "private": true,
   "repository": {
     "type": "git",

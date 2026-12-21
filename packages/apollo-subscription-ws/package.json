@@ -21,10 +21,10 @@
     "@types/ws": "8.18.2",
     "@vitest/coverage-v8": "5.1.2",
     "eslint": "10.17.0",
-    "fastify": "5.12.9",
+    "fastify": "5.12.10",
     "graphql": "17.1.0",
-    "prettier": "3.10.2",
-    "rimraf": "6.1.4",
+    "prettier": "3.10.3",
+    "rimraf": "6.1.5",
     "typescript": "6.0.3",
     "vitest": "5.1.2"
   },
@@ -50,7 +50,7 @@
   "peerDependencies": {
     "@apollo/server": "^5.5.4",
     "inversify": "^8.3.1",
-    "ws": "^8.23.2"
+    "ws": "^8.23.3"
   },
   "publishConfig": {
     "access": "public"
