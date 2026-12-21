@@ -14,8 +14,8 @@
     "@vitest/coverage-v8": "5.1.2",
     "eslint": "10.17.0",
     "graphql": "17.1.0",
-    "prettier": "3.10.2",
-    "rimraf": "6.1.4",
+    "prettier": "3.10.3",
+    "rimraf": "6.1.5",
     "typescript": "6.0.3",
     "vitest": "5.1.2"
   },

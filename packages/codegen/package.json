@@ -6,17 +6,17 @@
   "description": "InversifyJs GraphQL codegen package",
   "dependencies": {
     "@graphql-codegen/cli": "^8.0.0",
-    "@graphql-codegen/typescript": "^7.0.1",
+    "@graphql-codegen/typescript": "^7.0.2",
     "@graphql-codegen/typescript-resolvers": "^7.0.1",
-    "glob": "^15.0.3",
-    "prettier": "^3.10.2"
+    "glob": "^15.0.8",
+    "prettier": "^3.10.3"
   },
   "devDependencies": {
     "@graphql-codegen/plugin-helpers": "8.0.0",
     "@types/node": "26.6.12",
     "@vitest/coverage-v8": "5.1.2",
     "eslint": "10.17.0",
-    "rimraf": "6.1.4",
+    "rimraf": "6.1.5",
     "typescript": "6.0.3",
     "vitest": "5.1.2"
   },
