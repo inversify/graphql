@@ -11,7 +11,7 @@
   "devDependencies": {
     "@as-integrations/express5": "1.1.2",
     "@as-integrations/fastify": "3.1.0",
-    "@graphql-tools/utils": "13.2.3",
+    "@graphql-tools/utils": "13.2.4",
     "@inversifyjs/apollo-express": "workspace:*",
     "@inversifyjs/apollo-fastify": "workspace:*",
     "@inversifyjs/http-express": "5.10.2",
@@ -24,7 +24,7 @@
     "fastify": "5.12.10",
     "graphql": "17.1.0",
     "prettier": "3.10.3",
-    "rimraf": "6.1.5",
+    "rimraf": "6.1.6",
     "typescript": "6.0.3",
     "vitest": "5.1.2"
   },
@@ -50,7 +50,7 @@
   "peerDependencies": {
     "@apollo/server": "^5.5.4",
     "inversify": "^8.3.1",
-    "ws": "^8.23.3"
+    "ws": "^8.23.4"
   },
   "publishConfig": {
     "access": "public"
