@@ -5,17 +5,17 @@
   },
   "description": "InversifyJs GraphQL Apollo core package",
   "dependencies": {
-    "@graphql-tools/merge": "10.0.10",
-    "@graphql-tools/schema": "^11.0.10"
+    "@graphql-tools/merge": "10.0.11",
+    "@graphql-tools/schema": "^11.0.11"
   },
   "devDependencies": {
-    "@graphql-tools/utils": "13.2.3",
+    "@graphql-tools/utils": "13.2.4",
     "@types/node": "26.6.12",
     "@vitest/coverage-v8": "5.1.2",
     "eslint": "10.17.0",
     "graphql": "17.1.0",
     "prettier": "3.10.3",
-    "rimraf": "6.1.5",
+    "rimraf": "6.1.6",
     "typescript": "6.0.3",
     "vitest": "5.1.2"
   },
@@ -40,7 +40,7 @@
   "name": "@inversifyjs/apollo-core",
   "peerDependencies": {
     "@apollo/server": "^5.5.4",
-    "@apollo/subgraph": "^2.17.1",
+    "@apollo/subgraph": "^2.17.2",
     "inversify": "^8.3.1"
   },
   "publishConfig": {
